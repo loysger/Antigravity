@@ -1,4 +1,4 @@
-# 🌌 Antigravity Client (v1.0.84) — Десктопный шлюз и CLI-лаунчер для Antigravity IDE, 2.0 и `agy` без системного VPN (Windows, macOS, Linux, WSL2)
+# 🌌 Google Antigravity в России: Скачать клиент для IDE, 2.0 и CLI (Запуск БЕЗ VPN на Windows, macOS, Linux и WSL2)
 
 [![Latest Release](https://img.shields.io/github/v/release/loysger/Antigravity?style=flat-square&label=Актуальная%20версия&color=4f46e5)](https://github.com/loysger/Antigravity/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/loysger/Antigravity/total?style=flat-square&label=Скачиваний&color=059669)](https://github.com/loysger/Antigravity/releases/latest)
@@ -6,15 +6,15 @@
 [![Telegram Bot](https://img.shields.io/badge/Telegram%20Бот-@AntigravityVipbot-0088cc?style=flat-square&logo=telegram)](https://t.me/AntigravityVipbot?start=gh_readme)
 [![Support](https://img.shields.io/badge/Поддержка%2024%2F7-@Ultimateadvansed-0284c7?style=flat-square&logo=telegram)](https://t.me/Ultimateadvansed)
 
-**Antigravity Client** — кроссплатформенный локальный сетевой шлюз и менеджер запуска (`Tauri v2 + Rust`) для сред разработки **Google Antigravity IDE**, **Antigravity 2.0** и терминального агента **Antigravity CLI (`agy`)** с поддержкой актуальных моделей **Gemini 4 (Neon, Carbon, Hydrogen, Argon)** и **Claude 5.5 (Opus 5.5, Sonnet 5.5)**.
+**Google Antigravity** — передовая агентная среда разработки и автономный ИИ-ассистент нового поколения, объединяющий десктопную **Antigravity IDE**, мультиагентную среду **Antigravity 2.0** и терминальный агент **Antigravity CLI (`agy`)** с поддержкой флагманских моделей **Gemini 4 (Neon, Carbon, Hydrogen, Argon)** и **Claude 5.5 (Opus 5.5, Sonnet 5.5)**.
 
-Разработчики в России и странах СНГ часто сталкиваются со сбоями сетевого подключения и ошибками инициализации среды:
+При прямом подключении из России и стран СНГ разработчики сталкиваются с сетевыми ограничениями и ошибками доступа:
 - `Your current account is not eligible for Antigravity, because it is not currently available in your location` (`UNSUPPORTED_LOCATION`);
 - `400 Bad Request: User location is not supported for the API use`;
 - `Agent terminated due to error. You can prompt the model to try again...`;
 - `Agent execution terminated due to error` / `403 Forbidden` / `Singleflight refresh failed: You are not logged into Antigravity`.
 
-**Antigravity Client (v1.0.84)** маршрутизирует исключительно рабочий трафик среды разработки через локальный интерфейс `127.0.0.1:8047` **без системного VPN на компьютере** — сохраняя максимальную скорость домашнего интернета, стабильность длинных потоковых сессий и прямой доступ ко всем локальным и российским ресурсам.
+**Antigravity Client (v1.0.84)** — кроссплатформенный локальный сетевой шлюз и лаунчер (`Tauri v2 + Rust`), который обеспечивает стабильную работу **Google Antigravity в России без системного VPN** через локальный порт `127.0.0.1:8047` — со своим Google-аккаунтом (вкладка **«Мои аккаунты»**) или через облачный API-шлюз, сохраняя максимальную скорость домашнего интернета.
 
 > [!IMPORTANT]
 > **Рекомендация для пользователей ранних сборок (`v1.0.38` – `v1.0.83`):**  
@@ -154,6 +154,9 @@
 ---
 
 ## ❓ Часто задаваемые вопросы (FAQ)
+
+### ❓ Что делать, если Google Antigravity не работает в России?
+При прямом подключении из РФ возникают ошибки `400 User location is not supported` или `Your current account is not eligible in your location`. `Antigravity Client v1.0.84` маршрутизирует только рабочий трафик IDE через локальный порт `127.0.0.1:8047` без включения системного VPN, сохраняя полную скорость интернета и работу российских сайтов.
 
 ### ❓ Почему в моём приложении нет вкладки «Мои аккаунты» (`My Accounts`) или новых моделей Gemini 4?
 Вероятно, у вас установлена ранняя версия (`v1.0.38` – `v1.0.7x`). Скачайте и установите **[Antigravity Client v1.0.84](https://github.com/loysger/Antigravity/releases/latest)** поверх старой версии — настройки сохранятся, появятся вкладка **«Мои аккаунты»**, актуальный список моделей и автообновление.
